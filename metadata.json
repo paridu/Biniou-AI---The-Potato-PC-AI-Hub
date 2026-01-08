@@ -1,0 +1,8 @@
+{
+  "name": "Biniou AI - The Potato PC AI Hub",
+  "description": "A high-performance generative AI dashboard inspired by self-hosted local AI tools, optimized to feel fast even on modest hardware. Featuring text, image, video, and live audio generation powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
